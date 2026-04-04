@@ -358,7 +358,8 @@ def _collect_uplinks(devices: list, mac_to_dev: dict,
                 break
         if reverse_idx is not None:
             f = raw[reverse_idx]
-            used.add(i); used.add(reverse_idx)
+            used.add(i)
+            used.add(reverse_idx)
             # e: A→B  (e["src"]=A, e["port"] is A's port facing B)
             # f: B→A  (f["src"]=B, f["port"] is B's port facing A)
             merged.append({
@@ -493,8 +494,10 @@ def build_vlan_diagram(networks: list) -> str:
         nid     = re.sub(r"[^a-zA-Z0-9]", "_", name)
 
         parts = [name]
-        if vlan:   parts.append(f"VLAN {vlan}")
-        if subnet: parts.append(subnet)
+        if vlan:
+            parts.append(f"VLAN {vlan}")
+        if subnet:
+            parts.append(subnet)
         label = mmd_escape("<br/>".join(parts))
 
         cat = purpose if purpose in ("corporate", "guest") else "other"
