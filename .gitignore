@@ -1,0 +1,6 @@
+.env
+.venv/
+diagrams/
+__pycache__/
+*.pyc
+*.json
