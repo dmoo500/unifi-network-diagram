@@ -8,10 +8,9 @@ Only the latest version on the `main` branch is actively maintained.
 
 If you discover a security vulnerability in this project, please **do not open a public GitHub issue**.
 
-Instead, report it privately via one of these channels:
+Instead, report it privately via this channel:
 
 - **GitHub Private Vulnerability Reporting:** [Security Advisories](https://github.com/dmoo500/unifi-network-diagram/security/advisories/new)
-- **Email:** open a GitHub Security Advisory and we will coordinate there.
 
 Please include:
 - A description of the vulnerability
